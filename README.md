@@ -11,8 +11,8 @@ MSc Financial Mathematics · NCSU &nbsp;|&nbsp; BEng Computer Science · BITS Pi
 
 | Firm | Role | Highlight |
 |---|---|---|
-| **State Street** | Portfolio Risk Quant | $600B Securities Lending book · CCAR/Basel III stress testing |
-| **MSCI** | Quantitative Researcher | 70+ multi-asset strategies · MSCI Risk Control Indices |
+| **State Street** | Credit Risk Quant | $600B Securities Lending book · CCAR/Basel III stress testing |
+| **MSCI** | Quantitative Researcher | 50+ multi-asset strategies · MSCI Risk Control Indices |
 | **Futures First** | Quant Trader (Oil & Gas) | $15MM+ intraday volume · Sharpe 2.3 · 80% hit rate |
 | **Clearway Energy** | Quant Model Developer | Jump-diffusion forecasting · Power trading models · BESS Portfolio Optimization |
 
