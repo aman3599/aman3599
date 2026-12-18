@@ -23,4 +23,4 @@ MSc Financial Mathematics · NCSU &nbsp;|&nbsp; BEng Computer Science · BITS Pi
 Open to quant research, systematic trading, and front-office trading roles.
 Looking to collaborate on projects related to algorithmic trading, alpha capture, game theory.
 
-📧 aman3599@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/aman-syed/) &nbsp;|&nbsp; Boston, MA
+📧 aman3599@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/aman-syed/) &nbsp;|&nbsp; London, England, UK
